@@ -8,7 +8,7 @@
 | Round things (cups, balls, faces) still flat | "A flat front-view cut-out with even strokes, no volume, no side shading, no highlight" |
 | Sky up to all four edges | "No pale border and no pale corners" |
 | Right number of legs, paws, tails, objects | Give the exact counts |
-| No text, logo or stray mark | Repeat the "No text ..." line and name the mark to remove |
+| No text, logo or stray mark (except the label of the user's own product) | Repeat the "No text ..." line and name the mark to remove |
 | Subject large, sky open, not crowded | Give the size as a part of the picture height and remove background items |
 | Nothing left over from the style picture (pink palace, fort, pink flowers) | Repeat the "Do not show ..." line |
 | Same character as the approved picture | Give that picture as a reference and list its features again |

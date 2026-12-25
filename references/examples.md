@@ -1,6 +1,6 @@
 # Two complete films
 
-These are the exact prompts behind two finished clips, 7 seconds, 4:3, sound on. Pictures: `nano-banana-3` at 1K. Video: `seedance-2.6`, with the four pictures as references. Use them to learn the shape. Don't copy the story. Their payoffs start a little late: use the timings in `video-prompt.md`.
+These are the exact prompts behind two finished clips, 7 seconds, 4:3, sound on. Pictures: `nano-banana-3` at 1K. Video: `seedance-2.6`, with the four pictures as references. Use them to learn the shape. Don't copy the story, unless the person asks for exactly this film. Their payoffs start a little late: use the timings in `video-prompt.md`.
 
 ## Dinosaur to hen
 

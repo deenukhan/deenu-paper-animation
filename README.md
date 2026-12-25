@@ -14,14 +14,14 @@ A free skill for Claude. Tell it what you want, like *"Make a dinosaur that fold
 
 ## What you need
 - **Claude Code**, in the Claude desktop app (Code tab) or the terminal
-- A **Runway** account with credits, and the **Runway connector** switched on in Claude
+- A **Runway plan that includes Runway MCP** (the connection to Claude). On 25 December 2026, [Runway's pricing page](https://runway.com/pricing) listed it on the Pro and Max plans only. Check the page before you pay for a plan.
 
-The skill is free. The pictures and the video use your Runway credits. Claude shows you the video price and waits for your yes.
+The skill is free. The pictures and the video use your Runway credits. Pictures are cheap, so Claude makes them straight away and tells you what each one costs. The video costs much more, so Claude shows you the price and waits for your yes.
 
 ## Start
-**1. Connect Runway.** In Claude, open Settings, then Connectors, and add Runway.
+**1. Connect Runway.** In Claude, open Customize, then Connectors, then **Add custom connector**. Name it `Runway`, paste `https://mcp.runwayml.com/mcp`, and sign in to Runway. Don't pick "Runway Dev": that one is for developers.
 
-**2. Install the skill.** Paste this in Claude:
+**2. Install the skill.** In the Claude desktop app, open the **Code** tab and paste this. (The normal chat can't install a skill from a link.)
 ```
 Install this skill for me: https://github.com/deenukhan/deenu-paper-animation
 ```
@@ -49,6 +49,7 @@ Use Deenu's paper animation skill. Explain how a seed becomes a tree, in 9:16 fo
 ```
 Use Deenu's paper animation skill. Make an ad for my tea brand. The photo of the packet is attached.
 ```
+For an ad, read the label in the pictures before you say yes to the video. AI can get small print wrong.
 
 ## Good to know
 - The usual result is one 7-second clip in 4:3. Ask for 9:16 or 16:9 if you need it.
@@ -59,9 +60,12 @@ Use Deenu's paper animation skill. Make an ad for my tea brand. The photo of the
 
 ## If you're Claude: how to install this skill
 When someone asks you to install this skill from this link:
+
+0. If you can't run commands on their computer, you are probably in the normal Claude chat. Tell them to open the Code tab in the Claude desktop app and paste the same line there.
 1. Put it in their skills folder. The folder name must be exactly `deenu-paper-animation`.
    - macOS/Linux: `git clone --depth 1 https://github.com/deenukhan/deenu-paper-animation.git ~/.claude/skills/deenu-paper-animation`
    - Windows (PowerShell): `git clone --depth 1 https://github.com/deenukhan/deenu-paper-animation.git "$env:USERPROFILE\.claude\skills\deenu-paper-animation"`
+   - No git? Download https://github.com/deenukhan/deenu-paper-animation/archive/refs/heads/main.zip, unzip it, and rename `deenu-paper-animation-main` to `deenu-paper-animation` in the same skills folder.
    - Already there? Update it with `git -C ~/.claude/skills/deenu-paper-animation pull`
 2. Check that `SKILL.md` is directly inside that folder.
 3. Check that the Runway tools are available. If not, tell them to add the Runway connector.
@@ -71,7 +75,7 @@ When someone asks you to install this skill from this link:
 | | |
 |---|---|
 | `SKILL.md` | the steps Claude follows |
-| `references/` | story shape, picture and video prompt templates, checks, two complete examples with every prompt |
+| `references/` | story shape, picture and video prompt templates, checks, two finished films with their prompts |
 | `assets/style-reference.jpg` | the picture that sets the look |
 | `scripts/frame_sheet.sh` | turns a video into one sheet of frames, so Claude can check it |
 

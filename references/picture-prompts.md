@@ -3,7 +3,7 @@
 Model: `nano-banana-3`, size `1K`. Give the style picture with the tag `style` for every new picture. Edits don't need it.
 
 ## Template
-Keep the first and last paragraphs word for word. Fill in the middle ones.
+Keep the first and last paragraphs word for word, except for the shape, and for the text line in a brand ad (see `SKILL.md`). Fill in the middle ones.
 
 ```
 Make a NEW picture in exactly the same hand-made look as @style: a coloured-pencil DRAWING first, paper second. The same clearly visible diagonal coloured-pencil strokes across every shape and the whole sky, the same rough drawing-paper texture, the same flat hand-cut paper layers with hair-thin shadows, the same soft chalky colours. Landscape 4:3, seen straight from the front. The pencil sky, #B5D7F6 to #93CAF5, fills the picture evenly right up to all four edges, with no pale border and no pale corners.

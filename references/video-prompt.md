@@ -3,7 +3,7 @@
 Model: `seedance-2.6`. Four pictures as `referenceImages`: `scene1`, `scene2`, `peak`, `ending`.
 
 ## Template
-Keep the first two paragraphs and the last one close to word for word.
+Keep the first two paragraphs and the last one close to word for word. Change "landscape 4:3" together with the `ratio` setting: "tall 9:16" or "wide 16:9".
 
 ```
 Animated flat 2D paper cut-out collage in coloured pencil, landscape 4:3, 7 seconds, one continuous take. Match the drawing, pencil strokes, paper texture and soft chalky colours of the reference pictures exactly. @scene1 is how scene 1 looks when finished. @scene2 is how scene 2 looks when finished. @peak is [the moment] in scene 3. @ending is the very last frame.
